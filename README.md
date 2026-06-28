@@ -1,4 +1,4 @@
-# Ì≤≥ Credit Scoring Prediction using Machine Learning
+#  Credit Scoring Prediction using Machine Learning
 
 > A complete end-to-end Machine Learning project that predicts whether a loan applicant is likely to default based on their financial history.
 
@@ -10,7 +10,7 @@
 
 ---
 
-# Ì≥å Project Overview
+#  Project Overview
 
 Financial institutions evaluate applicants before approving loans.
 
@@ -31,7 +31,7 @@ The complete pipeline includes:
 
 ---
 
-# ÌæØ Objectives
+#  Objectives
 
 - Predict creditworthiness using historical financial records.
 - Compare multiple Machine Learning algorithms.
@@ -41,7 +41,7 @@ The complete pipeline includes:
 
 ---
 
-# Ì≥Ç Project Structure
+#  Project Structure
 
 ```
 CreditScoringProject/
@@ -81,7 +81,7 @@ CreditScoringProject/
 
 ---
 
-# Ì≥ä Dataset Information
+#  Dataset Information
 
 The dataset contains applicant financial information including:
 
@@ -143,7 +143,7 @@ Prediction
 
 ---
 
-# Ì¥ñ Models Implemented
+#  Models Implemented
 
 - Logistic Regression
 - Decision Tree Classifier
@@ -151,7 +151,7 @@ Prediction
 
 ---
 
-# Ì≥à Evaluation Metrics
+#  Evaluation Metrics
 
 The models are evaluated using:
 
@@ -165,7 +165,7 @@ The models are evaluated using:
 
 ---
 
-# Ì≥ä Model Performance
+#  Model Performance
 
 | Model | Accuracy |
 |--------|----------|
@@ -177,7 +177,7 @@ Random Forest achieved the best overall performance.
 
 ---
 
-# Ì≥â Feature Importance
+#  Feature Importance
 
 The project visualizes feature importance using Logistic Regression coefficients.
 
@@ -191,7 +191,7 @@ Important predictors include:
 
 ---
 
-# Ì∫Ä How to Run
+#  How to Run
 
 ### Clone Repository
 
@@ -253,7 +253,7 @@ python src/predict.py
 
 ---
 
-# Ì≤° Sample Prediction
+# ÔøΩÔøΩÔøΩ Sample Prediction
 
 ```
 Age : 28
@@ -283,7 +283,7 @@ Probability of Repayment : 91.4%
 
 ---
 
-# Ì≥ö Technologies Used
+#  Technologies Used
 
 - Python
 - Pandas
@@ -294,7 +294,7 @@ Probability of Repayment : 91.4%
 
 ---
 
-# Ì¥Æ Future Improvements
+#  Future Improvements
 
 - Hyperparameter Tuning (GridSearchCV)
 - Cross Validation
@@ -305,18 +305,17 @@ Probability of Repayment : 91.4%
 
 ---
 
-# Ì±®‚ÄçÌ≤ª Author
+#  Author
 
-**Mayank Sinharay**
+**Mayank Sinha Ray**
 
-B.Tech Computer Science and Engineering
+B.Tech Computer Science and Engineering (IIIT Kalyani)
 
 Interested in:
 
 - Machine Learning
 - Data Science
 - Artificial Intelligence
-- Software Development
 
 ---
 
