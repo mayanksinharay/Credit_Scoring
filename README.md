@@ -253,7 +253,7 @@ python src/predict.py
 
 ---
 
-# ��� Sample Prediction
+#  Sample Prediction
 
 ```
 Age : 28
